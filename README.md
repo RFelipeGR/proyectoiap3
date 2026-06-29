@@ -26,6 +26,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Nota para la defensa
+## Nota
 
 El proyecto utiliza un dataset tabular de regresion, por eso no se aplica una CNN como modelo principal. Las redes convolucionales son apropiadas especialmente para imagenes o datos con estructura espacial directa. Para cubrir redes neuronales en este problema se incluye una ANN mediante `MLPRegressor`, que si es compatible con datos tabulares.
